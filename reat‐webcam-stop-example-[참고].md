@@ -1,4 +1,3 @@
-`
 class WebcamCapture extends React.Component {
   setRef = (webcam) => {
     this.webcam = webcam;
@@ -32,6 +31,5 @@ ReactDOM.render(
   <WebcamCapture />,
   document.getElementById('root')
 );
-`
 
 [참고 링크](https://codepen.io/mozmorris/pen/PBezdq)
