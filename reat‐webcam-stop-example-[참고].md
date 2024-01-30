@@ -33,3 +33,4 @@ ReactDOM.render(
 );
 
 [참고 링크](https://codepen.io/mozmorris/pen/PBezdq)
+[Webcam 속성 설명](https://github.com/mozmorris/react-webcam) 
